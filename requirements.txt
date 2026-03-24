@@ -1,0 +1,20 @@
+# Core
+pydantic>=2.0
+typer>=0.12.0
+pyyaml>=6.0
+rich>=13.0
+
+# Video
+moviepy>=2.0
+Pillow>=10.0
+pygments>=2.17
+
+# TTS
+fish-audio-sdk
+edge-tts>=6.1
+
+# Recording
+playwright>=1.40
+
+# Utilities
+python-slugify>=8.0

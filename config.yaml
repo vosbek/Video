@@ -1,0 +1,23 @@
+tts:
+  provider: "fish-speech"          # "fish-speech" or "edge-tts"
+  fish_speech:
+    api_key: "${FISH_AUDIO_API_KEY}"
+    model: "default"
+    voice: "default"
+  edge_tts:
+    voice: "en-US-GuyNeural"
+    rate: "+0%"
+
+video:
+  resolution: [1920, 1080]
+  fps: 30
+  target_duration: 180             # seconds — guides script length
+
+browser_recording:
+  viewport: [1920, 1080]
+
+terminal_recording:
+  width: 120
+  height: 35
+  font_size: 22
+  theme: "Dracula"
